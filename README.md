@@ -1,9 +1,16 @@
-# YouTube-Downloader-simple
+# 🎶 YouTube-Downloader-simple
 
 ---
 
-Here is a simple Notebook YouTube downloader, no additional settings, no cookie and User Agent requests. The risk of failing to download it due to robots or other things is your responsibility.
+A super simple Google Colab Notebook YouTube downloader.  
+- 🚫 No extra settings  
+- 🚫 No cookies  
+- 🚫 No User-Agent  
+
+⚠️ Note: The risk of download failure due to robots or restrictions is your own responsibility.
 
 ---
 
-If you want to use it normally, after opening it in Google Colab, exit your browser and leave it for 3 hours, after 3 hours you can use it normally. 
+💡 Tip:  
+If you want to use it normally, after opening it in Google Colab, exit your browser and leave it for **3 hours**.  
+After that, you can use it normally.
